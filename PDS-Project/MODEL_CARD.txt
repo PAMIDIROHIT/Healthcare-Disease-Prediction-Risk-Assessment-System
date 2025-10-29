@@ -1,0 +1,63 @@
+
+================================================================================
+MODEL CARD: HEART DISEASE PREDICTION SYSTEM
+================================================================================
+
+Model Name: Random Forest (Tuned)
+Date Created: October 2025
+Version: 1.0
+
+MODEL DETAILS:
+--------------
+- Model Type: RandomForestClassifier
+- Framework: scikit-learn / XGBoost
+- Task: Binary Classification (Heart Disease Prediction)
+
+PERFORMANCE METRICS:
+-------------------
+- Accuracy: 0.9344
+- Precision: 0.9286
+- Recall: 0.9286
+- F1-Score: 0.9286
+- ROC-AUC: 0.9675
+
+TRAINING DATA:
+--------------
+- Source: UCI Heart Disease Dataset
+- Samples: 303 patients
+- Features: 23 (after feature engineering)
+- Train/Test Split: 80/20
+- Class Distribution: Balanced
+
+INTENDED USE:
+-------------
+- Clinical decision support system
+- Risk assessment tool
+- Preventive healthcare screening
+- Research and educational purposes
+
+LIMITATIONS:
+------------
+- Model trained on limited dataset (303 patients)
+- May not generalize to all populations
+- Should not replace professional medical diagnosis
+- Requires regular retraining with new data
+
+ETHICAL CONSIDERATIONS:
+-----------------------
+- Patient privacy must be maintained
+- Predictions should support, not replace, clinical judgment
+- Regular monitoring for bias and fairness
+- Transparent communication of model limitations
+
+FILES SAVED:
+------------
+- Model: best_model_random_forest_(tuned).pkl
+- Scaler: scaler.pkl
+- Features: feature_names.pkl
+
+CONTACT:
+--------
+For questions or issues, contact the development team.
+
+================================================================================
